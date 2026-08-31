@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chess</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <p>Enter SAN of your move in the text box below:</p>
+    <p id="turn_display">Turn: White</p>
+
+    <form id="move_form">
+        <label for="user-input">Enter text:</label>
+        <input type="text" id="user-input" name="userInput" placeholder="Enter move">
+        <button type="submit">Submit</button>
+        <button id="reset_button" type="button">Reset Board</button>
+    </form>
+
+    <pre id="board_display"></pre>
+    <p id="status_display">Status: </p>
+    <div id="board" class="board"></div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
