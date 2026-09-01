@@ -75,7 +75,16 @@ def print_board(board): #this gets the original board, checks it with the curren
     board = chess.Board(fen_string)
     print(board)
 
- 
+def update_board(board):
+    board_state = board.piece_map()
+    board_dictionary = {}
+    for square_index, piece in board_state.items():
+        coordinate_string = chess.square_name(square_index)
+        board_dictionary[coordinate_string] = piece.symbol()
+    return board_dictionary
+
+
+update_board(board)
 
 
 
